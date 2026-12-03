@@ -1,0 +1,11 @@
+{
+  "final_duration_s": 30.0,
+  "clips": [
+    { "id": "card-intro", "model": "html_card", "duration_s": 2.5 },
+    { "id": "clip1", "model": "video_wan_3_0", "duration_s": 15.0 },
+    { "id": "clip2", "model": "video_wan_3_0", "duration_s": 2.0 },
+    { "id": "clip3", "model": "video_wan_3_0_fast", "duration_s": 2.0 },
+    { "id": "clip4", "model": "video_wan_3_0", "duration_s": 4.0 },
+    { "id": "card-outro", "model": "html_card", "duration_s": 4.5 }
+  ]
+}
